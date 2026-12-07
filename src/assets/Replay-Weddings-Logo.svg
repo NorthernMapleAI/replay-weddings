@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="39 1048 429 245" width="858" height="490" role="img" aria-labelledby="title"><title id="title">Replay Weddings</title>
+<defs>
+<linearGradient id="metal" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f5e1d4"/><stop offset="1" stop-color="#c49c86"/></linearGradient>
+<linearGradient id="rose" x2="1" y2="1"><stop stop-color="#c65a79"/><stop offset="1" stop-color="#a32a50"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#b18a77" stop-opacity="0"/><stop offset=".42" stop-color="#c8a591"/><stop offset="1" stop-color="#edcdbc"/></linearGradient>
+<radialGradient id="flare"><stop stop-color="#fff5e9" stop-opacity=".82"/><stop offset=".25" stop-color="#e9bca1" stop-opacity=".47"/><stop offset="1" stop-color="#e9bca1" stop-opacity="0"/></radialGradient>
+<mask id="top"><path d="M0 0H216L221 12L0 8Z" fill="white"/><g fill="black"><rect x="17" y="2" width="9.38" height="6.6" rx=".7"/><rect x="31" y="2" width="9.38" height="6.6" rx=".7"/><rect x="45" y="2" width="9.38" height="6.6" rx=".7"/><rect x="59" y="2" width="9.38" height="6.6" rx=".7"/><rect x="73" y="2" width="9.38" height="6.6" rx=".7"/><rect x="87" y="2" width="9.38" height="6.6" rx=".7"/><rect x="101" y="2" width="9.38" height="6.6" rx=".7"/><rect x="115" y="2" width="9.38" height="6.6" rx=".7"/><rect x="129" y="2" width="9.38" height="6.6" rx=".7"/><rect x="143" y="2" width="9.38" height="6.6" rx=".7"/><rect x="157" y="2" width="9.38" height="6.6" rx=".7"/><rect x="171" y="2" width="9.38" height="6.6" rx=".7"/><rect x="185" y="2" width="9.38" height="6.6" rx=".7"/><rect x="199" y="2" width="9.38" height="6.6" rx=".7"/></g></mask>
+<mask id="bottom"><path d="M0 0H216L0 15Z" fill="white"/><g fill="black"><rect x="5" y="4" width="9.38" height="6.6" rx=".7"/><rect x="19" y="4" width="9.38" height="6.6" rx=".7"/><rect x="33" y="4" width="9.38" height="6.6" rx=".7"/><rect x="47" y="4" width="9.38" height="6.6" rx=".7"/><rect x="61" y="4" width="9.38" height="6.6" rx=".7"/><rect x="75" y="4" width="9.38" height="6.6" rx=".7"/><rect x="89" y="4" width="9.38" height="6.6" rx=".7"/><rect x="103" y="4" width="9.38" height="6.6" rx=".7"/><rect x="117" y="4" width="9.38" height="6.6" rx=".7"/><rect x="131" y="4" width="9.38" height="6.6" rx=".7"/><rect x="145" y="4" width="9.38" height="6.6" rx=".7"/><rect x="159" y="4" width="9.38" height="6.6" rx=".7"/><rect x="173" y="4" width="9.38" height="6.6" rx=".7"/><rect x="187" y="4" width="9.38" height="6.6" rx=".7"/></g></mask>
+</defs>
+<g transform="translate(135 1120) rotate(-13)"><path fill="url(#fade)" mask="url(#top)" d="M0 0H223V15H0Z"/><path d="m216 0 18 32" fill="none" stroke="#e3c3af" stroke-width="2"/></g>
+<g transform="translate(132 1268) rotate(-15)"><path fill="url(#metal)" mask="url(#bottom)" d="M0 0H216V15H0Z"/><path d="M1 15 2-15" stroke="#ceb09d" stroke-width=".9" opacity=".4"/></g>
+<g fill="none" stroke="#eddacf" stroke-width="5.2">
+<path d="M60 1176v-38h23q12 0 12 10t-12 10H60m19 0 17 18"/>
+<path d="M169 1138h-33v36h33m-33-19h28"/>
+<path d="M206 1176v-38h22q12 0 12 10t-12 10h-22"/>
+<path d="M277 1136v38h31"/>
+<path d="m409 1136 20 23 20-23m-20 23v18"/>
+<path d="m334 1175 26-36 26 36" stroke="url(#rose)" stroke-width="5.7"/>
+</g>
+<g fill="none" stroke="#efded4" stroke-width="1.45">
+<path d="m114 1194 4 12 5-12 5 12 4-12"/>
+<path d="M170 1194h-10v12h10m-10-6h8"/>
+<path d="M198 1194h5q7 0 7 6t-7 6h-5z"/>
+<path d="M239 1194h5q7 0 7 6t-7 6h-5z"/>
+<path d="M281 1193.5v13"/>
+<path d="M313 1207v-13l10 12v-13"/>
+<path d="M365 1196q-2-3-6-2-6 1-6 6t6 6q4 0 6-2v-4h-6"/>
+<path d="M404 1196q-2-3-6-2-6 2-1 5l4 2q6 3 0 5-4 2-7-2"/>
+</g>
+<g transform="translate(365 1099)">
+<circle r="21" fill="url(#flare)"/>
+<path fill="#d9ad95" opacity=".7" d="M-43 0L-3 -1 -13 -42 1 -4 17 -20 4 -2 42 -1 4 1 25 76 1 5 -20 21 -3 3Z"/>
+<path fill="#fff0e0" d="M-15 0L-2 -1 -4 -15 1 -3 9 -9 3 -1 16 0 3 2 7 16 0 3 -9 10 -3 1Z"/><circle r="2.4" fill="#fff8ed"/>
+</g></svg>

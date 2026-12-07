@@ -12,6 +12,10 @@ const picture = ([file, alt], sizes, hero = false) => `<img src="assets/${file}-
   sizes="${sizes}" alt="${escape(alt)}" ${hero ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
 const mail = `<a href="mailto:${escape(email)}">${escape(email)}</a>`;
 const call = `<a href="tel:${escape(telephone)}">${escape(phone)}</a>`;
+const logo = 'assets/Replay-Weddings-Logo.svg';
+const homeLink = `<a class="wordmark" href="#top" aria-label="Replay Weddings home">
+  <img src="${logo}" alt="Replay Weddings" width="858" height="490">
+</a>`;
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
@@ -29,7 +33,7 @@ const html = `<!doctype html>
   <meta name="description" content="${escape(description)}">
   <meta name="theme-color" content="#171513">
   <link rel="canonical" href="${escape(url)}">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="${logo}" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_CA">
   <meta property="og:site_name" content="${escape(name)}">
@@ -47,7 +51,7 @@ const html = `<!doctype html>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="nav-wrap">
-      <a class="wordmark" href="#top" aria-label="Replay Weddings home"><span>Replay</span><small>WEDDINGS</small></a>
+      ${homeLink}
       <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
       <nav id="navigation" aria-label="Main navigation">
         ${navigation.map(([id, label]) => `<a href="#${id}">${label}</a>`).join('')}
@@ -148,7 +152,7 @@ const html = `<!doctype html>
     </section>
   </main>
   <footer><div class="shell footer-content">
-    <a class="wordmark" href="#top" aria-label="Replay Weddings home"><span>Replay</span><small>WEDDINGS</small></a>
+    ${homeLink}
     <p>Ottawa–Gatineau · Greater Toronto Area</p>
     <p>AI-generated editorial imagery for illustration.</p>
   </div></footer>
